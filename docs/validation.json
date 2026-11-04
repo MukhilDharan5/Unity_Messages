@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-04",
+  "version": "0.2.0",
+  "android": {
+    "build": "passed",
+    "appAndIpcLint": "passed",
+    "suites": {
+      "org.unityconnect.messages.MessagesIpcTest": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "org.unityconnect.messages.MessagesTest": {
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "org.unityconnect.messages.MessagesUiTest": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "unityAndroid": {
+    "build": "passed",
+    "suites": {
+      "org.unityconnect.companion.PushNotificationsTest": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "org.unityconnect.companion.TelephonyTest": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "unityLinux": {
+    "debugAndReleaseBuild": "passed",
+    "pluginTests": 24,
+    "launcherTests": 1,
+    "failures": 0
+  },
+  "linuxFrontend": {
+    "protocolTests": 6,
+    "bridgeTests": 3,
+    "nativeUiTests": 6,
+    "failures": 0
+  },
+  "integration": {
+    "realTlsDbusTransport": "passed",
+    "unityPhoneNativeUi": "passed",
+    "unityShellNativeUiSmoke": "passed: 13 remaining-page layouts, no embedded SMS UI or requests",
+    "stagedInstallAndDesktopFileValidation": "passed",
+    "adapterReapplication": "idempotent",
+    "physicalPhoneMessagesBridge": "connected, available, consenting",
+    "smsRoleRegression": "Verified on Android 16: role held and permissions granted with legacy default-SMS API returning null; inbox page loads after the fix.",
+    "unityShellDesktopMenus": "passed: native exports and indicator actions, Messages entries removed",
+    "legacyMessagesLinks": "passed: 3 compatibility launcher checks"
+  },
+  "loopbackLatency": {
+    "environment": "Isolated localhost TLS peer + actual Unity daemon + D-Bus. Not a physical Android or carrier measurement.",
+    "samples": 20,
+    "medianMs": 2.44,
+    "p95Ms": 3.0
+  },
+  "physicalAndroidSmsValidated": false,
+  "physicalLanBluetoothLatencyMeasured": false,
+  "limitations": [
+    "SMS only; no MMS/RCS/iMessage",
+    "Carrier send/receive and physical latency not validated",
+    "Development-signed APKs; no release signing workflow"
+  ],
+  "physicalInboxReadValidated": true,
+  "interfaceReview": {
+    "data": "Synthetic contacts and SMS only",
+    "android": [
+      "inbox",
+      "light conversation",
+      "dark conversation"
+    ],
+    "linux": [
+      "wide conversation",
+      "compact conversation",
+      "dark conversation",
+      "empty inbox",
+      "disconnected",
+      "new message"
+    ],
+    "promotionalHeroCopy": "removed",
+    "nativeWindowControls": "available in conversation, empty and compact views"
+  },
+  "installedInterfaceUpdate": {
+    "version": "0.2.0",
+    "androidVersionCode": 3,
+    "sameSignerPreserved": true,
+    "linuxSourceMatches": true,
+    "linuxAppRunning": true,
+    "linuxClientApproved": true,
+    "phoneSmsAvailable": true,
+    "unityIntegrationState": "connected"
+  }
+}

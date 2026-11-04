@@ -1,0 +1,6 @@
+{
+  "environment": "Isolated localhost TLS peer + actual Unity daemon + D-Bus. Not a physical Android or carrier measurement.",
+  "samples": 20,
+  "medianMs": 2.44,
+  "p95Ms": 3.0
+}
