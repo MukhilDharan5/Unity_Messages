@@ -9,6 +9,10 @@ This is a **0.2.0 SMS-only implementation**. It does not implement MMS, RCS or i
 
 ![Native Linux conversation](docs/screenshots/linux-conversation.png)
 
+<img src="docs/screenshots/android-inbox.png" alt="Unity Messages Android inbox" width="300"> <img src="docs/screenshots/android-conversation.png" alt="Unity Messages Android conversation" width="300">
+
+The Linux and Android UI test captures use example conversations.
+
 ## Included
 
 - Android inbox, conversation view, contact search and new-message composer; default-SMS setup; send and receive SMS; dual SIM selection; private notifications; multipart sent/delivery reports.
