@@ -1,5 +1,15 @@
 # Unity Messages
 
+## Windows 10 and Windows 11
+
+A native WinUI 3 desktop port is implemented in the adjacent `Unity_Windows`
+project. Build it with `scripts/build.ps1 -Publish -SelfContained` and launch
+`dist/Unity/UnityMessages.exe`, or use the installed **Unity Messages** Start menu
+entry. It uses Unity's existing authenticated transport and this Android app's
+Messages API, including shared drafts, search, SIMs and conversation metadata.
+The main Unity Windows app no longer contains a Messages tab. The SMS-only scope
+is unchanged. See `Unity_Windows/docs/communications.md` for setup and validation.
+
 Part of [Unity](https://github.com/MukhilDharan5/Unity). This is an independent repository. See [repository scope and dependencies](docs/repository.md) and the [Core / Basic / Advanced definitions](https://github.com/MukhilDharan5/Unity/blob/main/README.md#unity-core-basic-and-advanced). The current sources are combined builds; separate tier builds are not implemented.
 
 
